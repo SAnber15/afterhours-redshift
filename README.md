@@ -8,9 +8,20 @@ A gold ring hangs just outside the racing line. Stay centered to top up your boo
 
 **Best on mobile. Plays well on PC, too.**
 
-[![REDSHIFT · Download the 25s trailer](media/film.jpg)](https://github.com/SAnber15/afterhours-redshift/releases/download/showcase/redshift-trailer.mp4)
+## Trailer
 
-[Download trailer · 25s](https://github.com/SAnber15/afterhours-redshift/releases/download/showcase/redshift-trailer.mp4) &nbsp; / &nbsp; [Social cut · 12.5s · portrait](https://github.com/SAnber15/afterhours-redshift/releases/download/showcase/redshift-social.mp4) &nbsp; / &nbsp; MP4 · 1080p60
+https://github.com/user-attachments/assets/ba9edb85-caf9-4b04-ba37-7545d1914e23
+
+[Download the trailer · 25s · 1080p60 MP4](https://github.com/SAnber15/afterhours-redshift/releases/download/showcase/redshift-trailer.mp4)
+
+<details>
+<summary>Watch the social cut · 12.5s · portrait</summary>
+
+https://github.com/user-attachments/assets/33ad0d67-8ac7-401a-8260-f9f399e6916a
+
+[Download the social cut · 1080p60 MP4](https://github.com/SAnber15/afterhours-redshift/releases/download/showcase/redshift-social.mp4)
+
+</details>
 
 ## Three courses, 87 gates
 
